@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Merge Arrays</title>
+  <style>
+    body { font-family: Arial; text-align: center; margin-top: 50px; background: #f9fff0; }
+    .container { background: #fff; padding: 20px; border-radius: 10px; width: 400px; margin: auto; box-shadow: 0 4px 10px rgba(0,0,0,0.2);}
+    input, button { margin: 10px; padding: 10px; border-radius: 5px; border: 1px solid #ccc; }
+    button { background: #4caf50; color: white; cursor: pointer; }
+    button:hover { background: #388e3c; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>Merge Two Arrays</h2>
+    <input type="text" id="arr1" placeholder="Enter first array (e.g. 1,2,3)">
+    <input type="text" id="arr2" placeholder="Enter second array (e.g. 4,5,6)">
+    <button onclick="mergeArrays()">Merge</button>
+    <p id="result"></p>
+  </div>
+
+  <script>
+    function mergeArrays() {
+      let arr1 = document.getElementById("arr1").value.split(",").map(Number);
+      let arr2 = document.getElementById("arr2").value.split(",").map(Number);
+      let merged = [...arr1, ...arr2];
+      document.getElementById("result").innerText = `Merged Array: [${merged.join(", ")}]`;
+    }
+  </script>
+</body>
+</html>
